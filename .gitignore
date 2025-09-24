@@ -1,0 +1,36 @@
+# Runtime files
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Logs and databases
+*.log
+*.sqlite
+/data/*.json           
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Models and large binaries
+/models/*.pkl
+/models/*.joblib
+
+# Node and frontend (if you later add React)
+node_modules/
+build/
+dist/
+
+# Coverage, pytest, etc.
+.coverage
+htmlcov/
